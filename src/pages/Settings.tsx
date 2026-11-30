@@ -232,6 +232,11 @@ export default function Settings() {
           </p>
         )}
       </section>
+
+      <p className="muted small center footnote">
+        PSPO Coach · version {__APP_VERSION__} du{' '}
+        {new Date(__BUILD_DATE__).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })}
+      </p>
     </div>
   );
 }
