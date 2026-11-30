@@ -37,20 +37,23 @@ VITE_SUPABASE_ANON_KEY=eyJ...
 
 Connectez-vous avec le même compte sur vos deux PC : votre progression, vos notes et votre partie en cours se synchronisent.
 
-## Mettre à jour la version en ligne (Netlify)
+## Mettre à jour la version en ligne
 
-L'application est hébergée sur **Netlify** : https://pspo-coach-hugo.netlify.app. Le fichier `netlify.toml` contient la configuration (build `npm run build`, dossier `dist`).
+Le code est sur GitHub : **https://github.com/zonesecreteh-cmyk/pspo-coach**.
 
-- **Si le site Netlify est relié à un dépôt Git** : chaque `git push` redéploie automatiquement.
-- **Sinon**, depuis le dossier du projet :
+À chaque `git push` sur `main`, le workflow [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml) :
+1. vérifie la Definition of Done (TypeScript, tests, banque de questions, build) ;
+2. publie le site sur Netlify (https://pspo-coach-hugo.netlify.app).
+
+Secrets du dépôt utilisés (GitHub > Settings > Secrets and variables > Actions) : `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `NETLIFY_SITE_ID`, `NETLIFY_AUTH_TOKEN`. Si `NETLIFY_AUTH_TOKEN` manque, les vérifications tournent quand même, mais la publication est sautée.
+
+Publication manuelle de secours :
 
 ```bash
-npm install -g netlify-cli   # une seule fois
-netlify login                # ouvre le navigateur
+npm install -g netlify-cli
+netlify login
 npm run build
 netlify deploy --prod --dir=dist
 ```
-
-Les variables `VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY` doivent être définies dans Netlify (*Site configuration > Environment variables*) si le build se fait chez Netlify.
 
 Les applications installées sur les deux PC se mettent à jour automatiquement au lancement suivant.

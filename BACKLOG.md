@@ -20,6 +20,7 @@
 | 30/11/2026 | **3 modes principaux** (séance du jour, examen blanc/rapide, entraînement par thème) ; Survie et Blitz deviennent des « Défis » secondaires | 7 modes au même niveau | Le chemin courant d'abord, les options avancées un niveau plus bas |
 | 30/11/2026 | Couche de jeu **gardée mais retravaillée** : elle ne récompense plus le volume (XP, combos, trophées) mais la préparation réelle (Indice de préparation, série de séances, jalons vers le Product Goal) | Supprimer le jeu, ou garder les XP | Donner envie de travailler **sur ce qui fait réussir l'examen** |
 | 30/11/2026 | Design aligné sur le skill **apple-design** (Emil Kowalski) : mots simples, icônes sobres, aucune emoji | Garder le style « jeu vidéo » | Simplicité, familiarité, retour immédiat au clic, accessibilité |
+| 30/11/2026 | Code sur **GitHub** (portfolio) et déploiement automatique à chaque push via GitHub Actions | Déploiement manuel | Le PO ne veut aucune manipulation ; GitHub sert de vitrine de ses projets |
 | 30/11/2026 | Hébergement confirmé : **Netlify** (fichiers `netlify.toml`, `.netlify/`) + **Supabase** | Vercel | Déjà en production ; aucune configuration Vercel dans le projet |
 
 > À compléter à chaque Sprint Review : chaque arbitrage du Product Owner est daté et justifié.
@@ -224,7 +225,7 @@ Chaque élément du backlog répond à un besoin exprimé. Un élément qui ne r
 
 | Ordre | ID | Élément | Epic | Taille | Notes |
 |---|---|---|---|---|---|
-| 1 | PBI-49 | Mettre le projet sous Git (dépôt GitHub privé) pour garder l'historique de construction | Documentation | 1 | Utile en entretien ; nécessite l'accord du PO |
+| ✅ | PBI-49 | Projet sous Git, dépôt GitHub `zonesecreteh-cmyk/pspo-coach` (privé), CI GitHub Actions (DoD : types, tests, questions, build) + déploiement Netlify | Documentation | 1 | Fait le 30/11. Le dépôt sera rendu public pour le portfolio sur décision du PO |
 | 2 | PBI-50 | Mesurer l'usage réel pendant 2 semaines (séances terminées, série, évolution de l'indice) avant d'ajouter des fonctionnalités | Valeur | 2 | Vérifier que la nouvelle motivation fonctionne (outcome) |
 | 3 | PBI-51 | Questions de mise en situation longues (3-4 phrases de contexte), comme à l'examen réel | Contenu | 8 | |
 | 4 | PBI-52 | Après une erreur, proposer la fiche du thème concernée | Pédagogie | 2 | |
