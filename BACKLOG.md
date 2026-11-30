@@ -225,7 +225,7 @@ Chaque élément du backlog répond à un besoin exprimé. Un élément qui ne r
 
 | Ordre | ID | Élément | Epic | Taille | Notes |
 |---|---|---|---|---|---|
-| ✅ | PBI-49 | Projet sous Git, dépôt GitHub `zonesecreteh-cmyk/pspo-coach` (privé), CI GitHub Actions (DoD : types, tests, questions, build) + déploiement Netlify | Documentation | 1 | Fait le 30/11. Le dépôt sera rendu public pour le portfolio sur décision du PO |
+| ✅ | PBI-49 | Projet sous Git, dépôt GitHub public `zonesecreteh-cmyk/pspo-coach`, CI GitHub Actions (DoD : types, tests, questions, build) + déploiement Netlify | Documentation | 1 | Fait le 30/11 ; dépôt rendu public pour le portfolio sur décision du PO |
 | 2 | PBI-50 | Mesurer l'usage réel pendant 2 semaines (séances terminées, série, évolution de l'indice) avant d'ajouter des fonctionnalités | Valeur | 2 | Vérifier que la nouvelle motivation fonctionne (outcome) |
 | 3 | PBI-51 | Questions de mise en situation longues (3-4 phrases de contexte), comme à l'examen réel | Contenu | 8 | |
 | 4 | PBI-52 | Après une erreur, proposer la fiche du thème concernée | Pédagogie | 2 | |
